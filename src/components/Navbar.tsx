@@ -58,17 +58,25 @@ export function Navbar({ onOpenEnquiry }: NavbarProps) {
       {/* 2. Floating glass sticky navbar */}
       <header className="sticky top-2 sm:top-3 z-40 px-3 sm:px-6 mt-2 sm:mt-3 pointer-events-none">
         <div className="max-w-6xl mx-auto pointer-events-auto rounded-full bg-[#FAF6EC]/85 backdrop-blur-md border border-[#12372A]/12 shadow-sm shadow-[#12372A]/8 px-2.5 sm:px-4 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-8">
-          {/* Zone 1: Brand mark (mobile: 44px circular pill only; desktop: pill + single-line name) */}
+          {/* Zone 1: Brand mark + staggered 3-line lockup */}
           <a
             href="#top"
             aria-label="EOD Subhash Park home"
-            className="flex items-center gap-2.5 shrink-0 focus-visible:rounded-full"
+            className="flex items-center gap-2 sm:gap-2.5 shrink-0 focus-visible:rounded-full"
           >
-            <span className="w-11 h-11 rounded-full bg-white/90 border border-[#12372A]/12 shadow-xs flex items-center justify-center shrink-0">
-              <ParkLogoMark className="w-6 h-6" />
+            <span className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white/90 border border-[#12372A]/12 shadow-xs flex items-center justify-center shrink-0">
+              <ParkLogoMark className="w-5 h-5 sm:w-6 sm:h-6" />
             </span>
-            <span className="hidden md:inline font-display text-lg font-semibold text-[#12372A] tracking-tight whitespace-nowrap shrink-0">
-              {SITE_CONFIG.brand.name}
+            <span className="flex flex-col font-display text-[#12372A] tracking-tight leading-[1.05] shrink-0 select-none">
+              <span className="pl-4 sm:pl-5 text-[10px] sm:text-[11px] font-semibold tracking-[0.08em] text-[#6B8F5E]">
+                EOD
+              </span>
+              <span className="pl-2 sm:pl-2.5 text-[12px] sm:text-[13px] font-semibold whitespace-nowrap">
+                Subhash
+              </span>
+              <span className="pl-4 sm:pl-5 text-[12px] sm:text-[13px] font-semibold italic text-[#2A7F8E] whitespace-nowrap">
+                Park
+              </span>
             </span>
           </a>
 
