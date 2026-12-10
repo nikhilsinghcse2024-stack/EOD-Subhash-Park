@@ -1,0 +1,8 @@
+{
+  "name": "EOD Subhash Park",
+  "description": "A family park with boating, gardens, food options, and a children's play area in Panchkuian, Civil Lines, Agra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
